@@ -56,3 +56,7 @@ Auf Netlify ist keine Einrichtung nötig: Das Repository verbinden, kein Build-B
 - `klassifiziereBeleg()` durch einen KI-Aufruf ersetzen. Der API-Schlüssel gehört dabei in eine Netlify Function oder ein anderes Backend, nie in `app.js`.
 - Regelbasiertes Ergebnis und KI-Ergebnis nebeneinander mit der Lösungsdatei vergleichen.
 - Hochladen von PDF- oder Bilddateien mit Texterkennung (OCR).
+
+## Lizenz
+
+Dieses Projekt steht unter der MIT-Lizenz. Details stehen in der Datei [`LICENSE`](LICENSE).
